@@ -34,14 +34,14 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about te
 
 ## 🚀 Featured Projects
 
-## 🚀 Featured Projects
-
 ### 📚 [StudySync](https://github.com/viaangela-max/studysync-student-dashboard)
+
 **Personal Project**
 
 A student productivity dashboard built with HTML, CSS, and JavaScript, featuring study session management and LocalStorage.
 
 ### 🛍️ [ReDeal](https://github.com/ohnathani/ReDeal)
+
 **Collaborative Project**
 
 A student-to-student marketplace platform developed using HTML, CSS, JavaScript, and Supabase.
@@ -52,6 +52,7 @@ A student-to-student marketplace platform developed using HTML, CSS, JavaScript,
 - Contributed to documentation and presentation.
 
 ### 🚍 [DavaoJeep](https://github.com/gitcarlherrich/Davao-Jeepney-Fair-Calculator)
+
 **Collaborative Project**
 
 A C-based jeepney fare calculator and route guide for Davao City.
@@ -60,8 +61,28 @@ A C-based jeepney fare calculator and route guide for Davao City.
 - Improved receipt and fare matrix formatting.
 - Implemented fixed-width display alignment.
 - Added distance validation and error handling.
+
 ## 📫 Let's Connect!
 
 Feel free to explore my repositories and follow my learning journey.
 
 Thanks for visiting! ✨
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=viaangela-max&show_icons=true&theme=radical&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viaangela-max&layout=compact&theme=radical&hide_border=true" height="165" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=viaangela-max&theme=radical&hide_border=true" />
+</p>
+
+---
+
+*Always learning, always building. 🚀*
