@@ -34,12 +34,14 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about te
 
 ## 🚀 Featured Projects
 
-### 📚 StudySync
+## 🚀 Featured Projects
+
+### 📚 [StudySync](https://github.com/viaangela-max/studysync-student-dashboard)
 **Personal Project**
 
 A student productivity dashboard built with HTML, CSS, and JavaScript, featuring study session management and LocalStorage.
 
-### 🛍️ ReDeal
+### 🛍️ [ReDeal](https://github.com/ohnathani/ReDeal)
 **Collaborative Project**
 
 A student-to-student marketplace platform developed using HTML, CSS, JavaScript, and Supabase.
@@ -49,7 +51,7 @@ A student-to-student marketplace platform developed using HTML, CSS, JavaScript,
 - Implemented the product request form.
 - Contributed to documentation and presentation.
 
-### 🚍 DavaoJeep
+### 🚍 [DavaoJeep](https://github.com/gitcarlherrich/Davao-Jeepney-Fair-Calculator)
 **Collaborative Project**
 
 A C-based jeepney fare calculator and route guide for Davao City.
@@ -58,7 +60,6 @@ A C-based jeepney fare calculator and route guide for Davao City.
 - Improved receipt and fare matrix formatting.
 - Implemented fixed-width display alignment.
 - Added distance validation and error handling.
-
 ## 📫 Let's Connect!
 
 Feel free to explore my repositories and follow my learning journey.
