@@ -35,16 +35,29 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about te
 ## 🚀 Featured Projects
 
 ### 📚 StudySync
-A student productivity dashboard designed to help students organize their study sessions and manage their academic tasks.
+**Personal Project**
+
+A student productivity dashboard built with HTML, CSS, and JavaScript, featuring study session management and LocalStorage.
 
 ### 🛍️ ReDeal
-A student-to-student marketplace platform that allows students to browse, list, and exchange products.
+**Collaborative Project**
+
+A student-to-student marketplace platform developed using HTML, CSS, JavaScript, and Supabase.
+
+**My Contributions:**
+- Developed the messaging interface.
+- Implemented the product request form.
+- Contributed to documentation and presentation.
 
 ### 🚍 DavaoJeep
-A Davao City jeepney fare calculator and route guide developed to help commuters understand fares and available routes.
+**Collaborative Project**
 
-### 🌐 Personal Portfolio
-A personal website showcasing my background, skills, projects, and journey as a Computer Science student.
+A C-based jeepney fare calculator and route guide for Davao City.
+
+**My Contributions:**
+- Improved receipt and fare matrix formatting.
+- Implemented fixed-width display alignment.
+- Added distance validation and error handling.
 
 ## 📫 Let's Connect!
 
