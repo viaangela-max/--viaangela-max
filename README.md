@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Vebs GitHub Profile Banner">
+</p>
 # Hi, I'm Vebs! 👋
 
 ### Computer Science Student | Aspiring Full-Stack Developer
